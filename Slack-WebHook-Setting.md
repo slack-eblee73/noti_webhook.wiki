@@ -6,6 +6,7 @@
 1. Slack에 Noti되는지 확인
 
 ## 채널생성
+![Slack 채널생성](https://github.com/slack-eblee73/noti_webhook/raw/main/images/createChannel.jpg)
 
 ## Slack App 생성
 
